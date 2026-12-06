@@ -5,6 +5,7 @@ project('dfuzzer', 'c',
                 'prefix=/usr',
                 'warning_level=2',
         ],
+        meson_version : '>= 0.59.0',
 )
 
 tests = []
